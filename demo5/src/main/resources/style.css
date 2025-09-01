@@ -1,0 +1,82 @@
+/* Root container */
+#root {
+    -fx-background-color: lightgray;
+}
+
+/* Title */
+#titleLabel {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: darkslategray;
+    -fx-alignment: center;
+    -fx-padding: 0 0 20 0;
+}
+
+/* Thumbnail grid styling */
+#thumbnailGrid {
+    -fx-background-color: white;
+    -fx-border-color: #d1d5db;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 20;
+}
+
+/* Thumbnails */
+.thumbnail {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 4, 0, 2, 2);
+    -fx-border-color: lightgray;
+    -fx-border-width: 2;
+    -fx-border-radius: 4;
+    -fx-cursor: hand;
+    -fx-background-color: white;
+    -fx-transition: all 0.2s ease-in-out;
+}
+
+.thumbnail:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 6, 0, 3, 3);
+    -fx-border-color: dodgerblue;
+}
+
+/* Full-view container */
+#fullViewPane {
+    -fx-background-color: white;
+    -fx-border-color: #d1d5db;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 20;
+}
+
+/* Center image area */
+#centerPane {
+    -fx-padding: 10;
+}
+
+/* Navigation bar */
+#navBox {
+    -fx-background-color: whitesmoke;
+    -fx-border-color: #e5e7eb;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 10;
+}
+
+/* Navigation buttons */
+.nav-button {
+    -fx-background-color: dodgerblue;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 8 16;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+    -fx-transition: background-color 0.2s ease-in-out;
+}
+
+.nav-button:hover {
+    -fx-background-color: mediumblue;
+}
+
+.nav-button:disabled {
+    -fx-background-color: lightgray;
+    -fx-cursor: default;
+}
